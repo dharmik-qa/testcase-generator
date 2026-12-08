@@ -1,0 +1,328 @@
+{
+  "engagement": "Demo Shop",
+  "baseUrl": "http://127.0.0.1:4599",
+  "generatedAt": "2026-12-08T12:44:59.536Z",
+  "personas": [
+    "anonymous",
+    "member"
+  ],
+  "modules": [
+    {
+      "name": "Home",
+      "prefix": "/",
+      "pages": [
+        {
+          "url": "http://127.0.0.1:4599/",
+          "path": "/",
+          "status": "ok",
+          "title": "Home",
+          "headings": [
+            "Dashboard"
+          ],
+          "forms": [],
+          "actions": [
+            {
+              "label": "Home",
+              "role": "a",
+              "locator": "a:has-text(\"Home\")",
+              "href": "/"
+            },
+            {
+              "label": "Settings",
+              "role": "a",
+              "locator": "a:has-text(\"Settings\")",
+              "href": "/settings"
+            },
+            {
+              "label": "Reports",
+              "role": "a",
+              "locator": "a:has-text(\"Reports\")",
+              "href": "/reports"
+            },
+            {
+              "label": "Admin",
+              "role": "a",
+              "locator": "a:has-text(\"Admin\")",
+              "href": "/admin"
+            },
+            {
+              "label": "Log out",
+              "role": "a",
+              "locator": "a:has-text(\"Log out\")",
+              "href": "/logout"
+            }
+          ],
+          "links": [
+            "http://127.0.0.1:4599/",
+            "http://127.0.0.1:4599/settings",
+            "http://127.0.0.1:4599/reports",
+            "http://127.0.0.1:4599/admin",
+            "http://127.0.0.1:4599/logout"
+          ],
+          "hasTestIds": false
+        }
+      ],
+      "reachableBy": [
+        "anonymous",
+        "member"
+      ],
+      "blockedFor": []
+    },
+    {
+      "name": "Forbidden",
+      "prefix": "/admin",
+      "pages": [
+        {
+          "url": "http://127.0.0.1:4599/admin",
+          "path": "/admin",
+          "status": "ok",
+          "title": "Forbidden",
+          "headings": [
+            "Forbidden"
+          ],
+          "forms": [],
+          "actions": [
+            {
+              "label": "Home",
+              "role": "a",
+              "locator": "a:has-text(\"Home\")",
+              "href": "/"
+            },
+            {
+              "label": "Settings",
+              "role": "a",
+              "locator": "a:has-text(\"Settings\")",
+              "href": "/settings"
+            },
+            {
+              "label": "Reports",
+              "role": "a",
+              "locator": "a:has-text(\"Reports\")",
+              "href": "/reports"
+            },
+            {
+              "label": "Admin",
+              "role": "a",
+              "locator": "a:has-text(\"Admin\")",
+              "href": "/admin"
+            },
+            {
+              "label": "Log out",
+              "role": "a",
+              "locator": "a:has-text(\"Log out\")",
+              "href": "/logout"
+            }
+          ],
+          "links": [
+            "http://127.0.0.1:4599/",
+            "http://127.0.0.1:4599/settings",
+            "http://127.0.0.1:4599/reports",
+            "http://127.0.0.1:4599/admin",
+            "http://127.0.0.1:4599/logout"
+          ],
+          "hasTestIds": false
+        }
+      ],
+      "reachableBy": [
+        "member"
+      ],
+      "blockedFor": [
+        "anonymous"
+      ]
+    },
+    {
+      "name": "Reports",
+      "prefix": "/reports",
+      "pages": [
+        {
+          "url": "http://127.0.0.1:4599/reports",
+          "path": "/reports",
+          "status": "ok",
+          "title": "Reports",
+          "headings": [
+            "Reports"
+          ],
+          "forms": [
+            {
+              "name": "form",
+              "selector": "form:has-text(\"Search\n      Filter\")",
+              "action": "/reports",
+              "method": "GET",
+              "fields": [
+                {
+                  "name": "q",
+                  "type": "search",
+                  "required": false,
+                  "label": "Search",
+                  "locator": "#q"
+                }
+              ],
+              "submitLabel": "Filter"
+            }
+          ],
+          "actions": [
+            {
+              "label": "Home",
+              "role": "a",
+              "locator": "a:has-text(\"Home\")",
+              "href": "/"
+            },
+            {
+              "label": "Settings",
+              "role": "a",
+              "locator": "a:has-text(\"Settings\")",
+              "href": "/settings"
+            },
+            {
+              "label": "Reports",
+              "role": "a",
+              "locator": "a:has-text(\"Reports\")",
+              "href": "/reports"
+            },
+            {
+              "label": "Admin",
+              "role": "a",
+              "locator": "a:has-text(\"Admin\")",
+              "href": "/admin"
+            },
+            {
+              "label": "Log out",
+              "role": "a",
+              "locator": "a:has-text(\"Log out\")",
+              "href": "/logout"
+            },
+            {
+              "label": "Load more",
+              "role": "button",
+              "locator": "[data-testid=\"load-more\"]",
+              "href": null
+            },
+            {
+              "label": "Filter",
+              "role": "button",
+              "locator": "button:has-text(\"Filter\")",
+              "href": null
+            }
+          ],
+          "links": [
+            "http://127.0.0.1:4599/",
+            "http://127.0.0.1:4599/settings",
+            "http://127.0.0.1:4599/reports",
+            "http://127.0.0.1:4599/admin",
+            "http://127.0.0.1:4599/logout"
+          ],
+          "hasTestIds": true
+        }
+      ],
+      "reachableBy": [
+        "member"
+      ],
+      "blockedFor": [
+        "anonymous"
+      ]
+    },
+    {
+      "name": "Settings",
+      "prefix": "/settings",
+      "pages": [
+        {
+          "url": "http://127.0.0.1:4599/settings",
+          "path": "/settings",
+          "status": "ok",
+          "title": "Settings",
+          "headings": [
+            "Settings"
+          ],
+          "forms": [
+            {
+              "name": "form",
+              "selector": "[data-testid=\"profile-form\"]",
+              "action": "/api/profile",
+              "method": "POST",
+              "fields": [
+                {
+                  "name": "name",
+                  "type": "text",
+                  "required": true,
+                  "label": "Display name",
+                  "locator": "#name"
+                },
+                {
+                  "name": "bio",
+                  "type": "textarea",
+                  "required": false,
+                  "label": "Bio",
+                  "locator": "#bio"
+                }
+              ],
+              "submitLabel": "Save changes"
+            }
+          ],
+          "actions": [
+            {
+              "label": "Home",
+              "role": "a",
+              "locator": "a:has-text(\"Home\")",
+              "href": "/"
+            },
+            {
+              "label": "Settings",
+              "role": "a",
+              "locator": "a:has-text(\"Settings\")",
+              "href": "/settings"
+            },
+            {
+              "label": "Reports",
+              "role": "a",
+              "locator": "a:has-text(\"Reports\")",
+              "href": "/reports"
+            },
+            {
+              "label": "Admin",
+              "role": "a",
+              "locator": "a:has-text(\"Admin\")",
+              "href": "/admin"
+            },
+            {
+              "label": "Log out",
+              "role": "a",
+              "locator": "a:has-text(\"Log out\")",
+              "href": "/logout"
+            },
+            {
+              "label": "Save changes",
+              "role": "button",
+              "locator": "[data-testid=\"save\"]",
+              "href": null
+            }
+          ],
+          "links": [
+            "http://127.0.0.1:4599/",
+            "http://127.0.0.1:4599/settings",
+            "http://127.0.0.1:4599/reports",
+            "http://127.0.0.1:4599/admin",
+            "http://127.0.0.1:4599/logout"
+          ],
+          "hasTestIds": true
+        }
+      ],
+      "reachableBy": [
+        "member"
+      ],
+      "blockedFor": [
+        "anonymous"
+      ]
+    }
+  ],
+  "gaps": [
+    "2 module(s) have no discoverable form (Home, Forbidden) — input coverage there cannot be generated mechanically."
+  ],
+  "stats": {
+    "pages": 4,
+    "forms": 2,
+    "actions": 23,
+    "pagesWithTestIds": 2,
+    "blocked": 3,
+    "skipped": 2
+  }
+}

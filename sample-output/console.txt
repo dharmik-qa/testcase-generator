@@ -1,0 +1,6 @@
+fixture app on http://127.0.0.1:4599
+anonymous: 1 pages, 3 blocked, 1 skipped
+member: 4 pages, 0 blocked, 1 skipped
+4 modules, 36 test cases
+coverage: all six directions on every module
+wrote output/app-map.json, output/testcases.md, output/browserstack.csv
